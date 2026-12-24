@@ -1,11 +1,11 @@
- <h1 align="center">Kiasho</h1>
+# Kiasho
 
 <p align="center">
   <strong>A Modern SaaS Landing Page Experience</strong>
 </p>
 
 <p align="center">
-  A premium, responsive Persian landing page concept for a unified team workspace platform.
+  A premium, responsive, Persian-first landing page concept for a unified team workspace platform.
 </p>
 
 <p align="center">
@@ -13,7 +13,7 @@
     <img src="https://img.shields.io/badge/🌐_Live_Demo-Visit_Website-8B6CFF?style=for-the-badge" alt="Live Demo" />
   </a>
   <a href="https://github.com/Ahnojabaiee/kiasho-landing-page">
-    <img src="https://img.shields.io/badge/GitHub-Private_Repository-24292F?style=for-the-badge&logo=github" alt="Private GitHub Repository" />
+    <img src="https://img.shields.io/badge/GitHub-Public_Repository-24292F?style=for-the-badge&logo=github" alt="Public GitHub Repository" />
   </a>
 </p>
 
@@ -36,7 +36,7 @@
 </p>
 
 <p align="center">
-  <em>Explore the live experience: interactive visuals, elegant dark UI, and customizable color themes.</em>
+  <em>Explore the live experience featuring an elegant dark interface, interactive components, and customizable visual themes.</em>
 </p>
 
 ## Screenshots
@@ -44,7 +44,7 @@
 <p align="center">
   <img src="screenshots/themes.png" alt="Kiasho customizable color themes" width="100%" />
   <br />
-  <em>Customizable visual themes</em>
+  <em>Customizable color themes</em>
 </p>
 
 <p align="center">
@@ -56,54 +56,56 @@
 <p align="center">
   <img src="screenshots/pricing.png" alt="Kiasho pricing section" width="100%" />
   <br />
-  <em>Pricing and plans</em>
+  <em>Pricing and subscription plans</em>
 </p>
 
 <p align="center">
   <img src="screenshots/responsive.png" alt="Kiasho responsive layouts across screen sizes" width="100%" />
   <br />
-  <em>Responsive design</em>
+  <em>Responsive layouts across different devices</em>
 </p>
 
 ---
 
 ## Overview
 
-**Kiasho** is a modern landing page concept for a unified team workspace platform, bringing project management, team collaboration, and organizational tools together in one cohesive experience.
+**Kiasho** is a modern SaaS landing page concept designed for a unified team workspace platform.
 
-The project combines a premium dark interface, refined visual details, interactive components, and smooth animations to create an engaging product presentation.
+The concept brings project management, team collaboration, and organizational tools together in a cohesive digital experience.
 
-Designed with a Persian-first approach, Kiasho features a fully right-to-left layout and responsive experiences across desktop, tablet, and mobile devices.
+Built with a Persian-first approach, Kiasho features a fully right-to-left (RTL) layout, a premium dark interface, refined visual details, interactive components, and smooth animations.
+
+The project focuses on creating a polished product presentation while maintaining usability, responsiveness, and visual consistency across different screen sizes.
 
 ## Key Features
 
-- **Premium Dark UI** — A clean, modern interface with a distinctive visual identity.
-- **Dynamic Color Themes** — Four customizable accent color schemes.
-- **Interactive Theme Switcher** — Instantly explore different visual styles.
-- **Smooth Animations** — Motion effects and transitions powered by Framer Motion.
-- **Responsive Layout** — Adapted for desktop, tablet, and mobile screens.
-- **Interactive Navigation** — Engaging feature navigation and content sections.
-- **Mobile Interactions** — Horizontal scrolling and swipe-friendly experiences.
-- **Product Showcase** — Dedicated sections for statistics, features, and integrations.
-- **Pricing Section** — Structured presentation of plans and pricing.
-- **FAQ Section** — Expandable frequently asked questions.
-- **Contact Modal** — An interactive contact experience.
-- **Persian & RTL Support** — Persian typography and right-to-left layout conventions.
+- **Premium Dark UI** — A modern interface with a distinctive visual identity.
+- **Customizable Color Themes** — Four interchangeable accent color schemes.
+- **Interactive Theme Switcher** — Instantly switch between different visual styles.
+- **Smooth Animations** — Fluid transitions and motion effects powered by Framer Motion.
+- **Fully Responsive Design** — Optimized layouts for desktop, tablet, and mobile devices.
+- **Interactive Navigation** — Engaging navigation and content exploration.
+- **Mobile-Friendly Interactions** — Horizontal scrolling and touch-friendly experiences.
+- **Product Showcase** — Dedicated sections for features, statistics, and integrations.
+- **Pricing Plans** — Structured presentation of subscription plans.
+- **Interactive FAQ** — Expandable frequently asked questions.
+- **Contact Modal** — An interactive contact interface.
+- **Persian & RTL Support** — Right-to-left layout and Persian typography conventions.
 
 ## Tech Stack
 
 | Technology | Purpose |
 |:--|:--|
-| [Next.js](https://nextjs.org/) 15 | React framework and application architecture |
-| [React](https://react.dev/) 19 | Component-based UI development |
+| [Next.js 15](https://nextjs.org/) | React framework and application architecture |
+| [React 19](https://react.dev/) | Component-based UI development |
 | [TypeScript](https://www.typescriptlang.org/) | Static typing and maintainable code |
-| [Tailwind CSS](https://tailwindcss.com/) 3 | Utility-first styling |
+| [Tailwind CSS 3](https://tailwindcss.com/) | Utility-first styling |
 | [Framer Motion](https://motion.dev/) | Animations and interactive transitions |
-| [Lucide React](https://lucide.dev/) | Interface icons |
+| [Lucide React](https://lucide.dev/) | Modern interface icons |
 
 ## Color System
 
-Kiasho features four interchangeable accent themes, each with its own visual assets.
+Kiasho features four interchangeable accent themes, each with its own visual identity.
 
 | Theme | Accent Color | Hex |
 |:--|:--|:--|
@@ -118,7 +120,7 @@ Follow these steps to run the project locally.
 
 ### Prerequisites
 
-- Node.js
+- Node.js (LTS recommended)
 - npm
 
 ### Installation
@@ -161,7 +163,7 @@ npm run start
 ## Project Structure
 
 ```text
-kiasho-landing-v10/
+kiasho-landing-page/
 ├── public/
 │   └── images/
 │       └── themes/
@@ -190,13 +192,13 @@ kiasho-landing-v10/
 
 ## Design Philosophy
 
-The visual direction of Kiasho focuses on three core principles:
+The visual direction of Kiasho is built around three core principles:
 
-- **Clarity:** Presenting product information through a structured and intuitive layout.
-- **Consistency:** Maintaining a cohesive design system across all sections and themes.
-- **Interaction:** Using subtle animations and responsive interactions to make the experience feel more engaging.
+- **Clarity** — Presenting information through a structured and intuitive layout.
+- **Consistency** — Maintaining a cohesive design system across all sections and themes.
+- **Interaction** — Using thoughtful animations and responsive interactions to create a more engaging experience.
 
-The result is a polished product showcase that balances visual identity, usability, and technical implementation.
+Every element is designed to contribute to a cohesive product presentation, balancing visual identity, usability, and technical implementation.
 
 ---
 
@@ -204,4 +206,8 @@ The result is a polished product showcase that balances visual identity, usabili
   <strong>Kiasho — Designed with attention to detail.</strong>
   <br />
   Built with Next.js, React, TypeScript, and Tailwind CSS.
+  <br /><br />
+  <a href="https://kiasho-landing-page.vercel.app/">Live Demo</a>
+  ·
+  <a href="https://github.com/Ahnojabaiee/kiasho-landing-page">GitHub Repository</a>
 </p>
